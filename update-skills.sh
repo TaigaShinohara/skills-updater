@@ -19,7 +19,7 @@ set -u
 DEST="${SKILLS_DIR:-$HOME/.claude/skills}"
 SRC="${SKILLS_SRC:-$HOME/.taiga-skills-src}"
 OWNER="TaigaShinohara"
-REPOS="concept-driven-ux mobile-onboarding meaningful-app-design store-submission-skills easy-i18n-skill simple-glass-skill material-design-3-ui-skill agent-friendly-app-design-skill external-reason-motivation-review-skill minimal-information-design-skill"
+REPOS="concept-driven-ux mobile-onboarding meaningful-app-design store-submission-skills easy-i18n-skill simple-glass-skill material-design-3-ui-skill agent-friendly-app-design-skill external-reason-motivation-review-skill minimal-information-design-skill pleasant-motion-skill"
 
 mkdir -p "$DEST" "$SRC"
 

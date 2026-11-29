@@ -12,7 +12,7 @@ curl -fsSL https://raw.githubusercontent.com/TaigaShinohara/skills-updater/main/
 - 2回目以降：clone を pull で最新化してからコピーし直すので、**同じ1行で常に最新**になる
 - 置き場を変えたい場合：`SKILLS_DIR=~/.codex/skills bash update-skills.sh`（環境変数で指定）
 
-## 対象（10リポジトリ・15スキル）
+## 対象（11リポジトリ・16スキル）
 
 | リポジトリ | スキル |
 |---|---|
@@ -26,6 +26,7 @@ curl -fsSL https://raw.githubusercontent.com/TaigaShinohara/skills-updater/main/
 | agent-friendly-app-design-skill | agent_friendly_app_design |
 | external-reason-motivation-review-skill | external_reason_motivation_review |
 | minimal-information-design-skill | minimal-information-design |
+| pleasant-motion-skill | pleasant_motion |
 
 - meaningful-app-design は非公開リポジトリ。gh CLI で本人のアカウントにログイン済みの環境なら自動で取得でき、できない場合はその旨を表示して他だけ進める。
 - スキルの使い方は各 SKILL.md が正本。ストア提出の確定・支払い・規約同意は本人の明示承認が必要で、鍵類（署名鍵・証明書秘密鍵・APIキー）は扱わない、という約束は各スキル側の指示に従うこと。
