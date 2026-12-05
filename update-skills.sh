@@ -21,6 +21,9 @@ SRC="${SKILLS_SRC:-$HOME/.taiga-skills-src}"
 OWNER="TaigaShinohara"
 REPOS="concept-driven-ux mobile-onboarding meaningful-app-design store-submission-skills easy-i18n-skill simple-glass-skill material-design-3-ui-skill agent-friendly-app-design-skill external-reason-motivation-review-skill minimal-information-design-skill pleasant-motion-skill yohaku-design-skill flowing-light-design-skill"
 
+# 改名されたスキル（旧名:新名）。新名が入っていて、旧名フォルダの SKILL.md が旧名を名乗っている場合だけ旧名を消す。
+LEGACY_SKILLS="pleasant_motion:pleasant-motion"
+
 mkdir -p "$DEST" "$SRC"
 
 clone_or_pull() {
@@ -81,6 +84,15 @@ for repo in $REPOS; do
     rm -rf "$tmp"
   else
     echo "  ! スキル本体が見つかりませんでした: $repo"
+  fi
+done
+
+for pair in $LEGACY_SKILLS; do
+  old="${pair%%:*}"; new="${pair##*:}"
+  if [ -d "$DEST/$old" ] && [ -f "$DEST/$new/SKILL.md" ] \
+     && grep -qE "^name:[[:space:]]*${old}[[:space:]]*$" "$DEST/$old/SKILL.md" 2>/dev/null; then
+    rm -rf "$DEST/$old"
+    echo "  旧名を削除: $old（$new に改名済み）"
   fi
 done
 
