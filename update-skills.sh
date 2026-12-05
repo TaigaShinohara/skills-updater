@@ -92,7 +92,7 @@ for pair in $LEGACY_SKILLS; do
   if [ -d "$DEST/$old" ] && [ -f "$DEST/$new/SKILL.md" ] \
      && grep -qE "^name:[[:space:]]*${old}[[:space:]]*$" "$DEST/$old/SKILL.md" 2>/dev/null; then
     rm -rf "$DEST/$old"
-    echo "  旧名を削除: $old（$new に改名済み）"
+    echo "  旧名を削除: ${old}（${new} に改名済み）"
   fi
 done
 
