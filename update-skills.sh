@@ -11,7 +11,7 @@
 #   - 対象リポジトリを ~/.taiga-skills-src に clone（2回目以降は pull で最新化）
 #   - 各リポジトリの skills/ フォルダ内（SKILL.md を含むフォルダ）を置き場へ丸ごとコピー
 #   - リポジトリ直下がスキル本体のもの（material-design-3-ui-skill）も自動で拾う
-#   - meaningful-app-design は非公開リポジトリ。gh CLI でログイン済みなら取得でき、
+#   - meaningful-app-ui-design-skill は非公開リポジトリ。gh CLI でログイン済みなら取得でき、
 #     できなければその旨を表示して他のスキルだけ進める
 
 set -u
@@ -19,7 +19,7 @@ set -u
 DEST="${SKILLS_DIR:-$HOME/.claude/skills}"
 SRC="${SKILLS_SRC:-$HOME/.taiga-skills-src}"
 OWNER="TaigaShinohara"
-REPOS="concept-driven-ux mobile-onboarding meaningful-app-design store-submission-skills easy-i18n-skill simple-glass-skill material-design-3-ui-skill agent-friendly-app-design-skill external-reason-motivation-review-skill minimal-information-design-skill pleasant-motion-skill yohaku-design-skill flowing-light-design-skill"
+REPOS="concept-driven-ux-skill mobile-onboarding-design-skill meaningful-app-ui-design-skill store-submission-skill app-i18n-localization-skill simple-glass-ui-skill material-design-3-ui-skill agent-friendly-app-design-skill external-reason-motivation-review-skill minimal-information-design-skill pleasant-motion-skill yohaku-ui-design-skill flowing-light-design-skill"
 
 # 改名されたスキル（旧名:新名）。新名が入っていて、旧名フォルダの SKILL.md が旧名を名乗っている場合だけ旧名を消す。
 LEGACY_SKILLS="pleasant_motion:pleasant-motion-skill agent-friendly-app-design:agent-friendly-app-design-skill concept-driven-ux:concept-driven-ux-improvement-skill experience-balance:experience-balance-review-skill independent-review:design-independent-review-skill easy_i18n:app-i18n-localization-skill external-reason-motivation-review:external-reason-motivation-review-skill material-design-3-ui:material-design-3-ui-skill meaningful_app_design:meaningful-app-ui-design-skill minimal-information-design:minimal-information-design-skill mobile_onboarding:mobile-onboarding-design-skill new-app-setup:android-new-app-setup-skill pleasant-motion:pleasant-motion-skill simple-glass:simple-glass-ui-skill store_listing_pack:store-listing-assets-skill store_rejection_checklist:store-rejection-check-skill store_review_readiness:store-review-readiness-skill store_submission_ops:store-submission-workflow-skill yohaku_design:yohaku-ui-design-skill"
