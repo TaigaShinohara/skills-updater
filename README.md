@@ -12,7 +12,7 @@ curl -fsSL https://raw.githubusercontent.com/TaigaShinohara/skills-updater/main/
 - 2回目以降：clone を pull で最新化してからコピーし直すので、**同じ1行で常に最新**になる
 - 置き場を変えたい場合：`SKILLS_DIR=~/.codex/skills bash update-skills.sh`（環境変数で指定）
 
-## 対象（15リポジトリ・20スキル）
+## 対象（16リポジトリ・21スキル）
 
 | リポジトリ | スキル |
 |---|---|
@@ -31,6 +31,7 @@ curl -fsSL https://raw.githubusercontent.com/TaigaShinohara/skills-updater/main/
 | flowing-light-design-skill | flowing-light-design-skill |
 | android-new-app-setup-skill | android-new-app-setup-skill（Android 専用） |
 | apple-hig-ios-design-skill | apple-hig-ios-design-skill（iOS 専用） |
+| game-improvement-essence-skill | game-improvement-essence-skill |
 
 - 命名規則：単語の区切りは `-`、末尾は `-skill`、名前から用途が分かること。
 - 旧名からの移行：スキル名の統一で旧名（`pleasant-motion`、`store_listing_pack` など）が改名された。更新時に、新名が入っていて旧名の `SKILL.md`（`name:` が旧名のまま）が残っている場合に限り、旧名のフォルダを自動で削除する（同じスキルが2つ並ぶのを防ぐ。他のフォルダは触らない）。
